@@ -1,4 +1,6 @@
 ---
+title: "How to trade Gmoon coins"
+description: "Trade any Gmoon coin against USDG in its own Uniswap v4 pool on Robinhood Chain, on gmoon.trade or in any Uniswap v4 terminal."
 icon: lucide/arrow-left-right
 ---
 

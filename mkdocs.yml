@@ -1,5 +1,6 @@
 site_name: Gmoon Docs
-site_description: Gmoon documentation
+site_url: https://docs.gmoon.trade/
+site_description: Gmoon is a coin launchpad on Robinhood Chain. Launch a coin in one transaction into a Uniswap v4 pool and earn trading fees as tokenized stocks, ETFs and crypto.
 theme:
   name: material
   custom_dir: overrides
@@ -15,7 +16,7 @@ theme:
     - navigation.sections
     - content.code.copy
 extra_css:
-  - stylesheets/web3.css
+  - stylesheets/web3.css?v=20261122
 extra_javascript:
   - javascripts/header.js
   - javascripts/fee-chart.js
@@ -58,3 +59,7 @@ markdown_extensions:
 
 extra:
   generator: false
+  social:
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/gmoontrade
+

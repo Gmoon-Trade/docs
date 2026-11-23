@@ -1,5 +1,6 @@
 ---
-title: Overview
+title: "Coin launchpad on Robinhood Chain"
+description: "Gmoon launches a coin in one transaction into its own Uniswap v4 pool with USDG. Trading fees are paid to holders as tokenized stocks, ETFs and crypto."
 icon: lucide/book-open
 ---
 

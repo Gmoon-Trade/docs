@@ -1,4 +1,6 @@
 ---
+title: "Events to index"
+description: "Rebuild every Gmoon coin, trade, deposit and reward from on-chain events. Index the Controller, Hook and Vault from their deployment blocks."
 icon: lucide/activity
 ---
 

@@ -1,4 +1,6 @@
 ---
+title: "Trading fees (1% to 5%)"
+description: "How the Gmoon hook charges a 1% to 5% fee in USDG on every buy and sell, and how it is split between the Earn Vault, the creator and the protocol."
 icon: lucide/percent
 ---
 

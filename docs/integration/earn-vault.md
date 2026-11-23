@@ -1,4 +1,6 @@
 ---
+title: "Earn Vault contract integration"
+description: "Integrate the Gmoon Earn Vault: deposit and withdraw coins, claim rewards in reward assets and read each coin's logical vault."
 icon: lucide/landmark
 ---
 

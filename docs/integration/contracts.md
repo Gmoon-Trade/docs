@@ -1,4 +1,6 @@
 ---
+title: "Smart contracts on Robinhood Chain"
+description: "Gmoon contract overview on Robinhood Chain (chain ID 4663): Controller, Hook, Earn Vault and Lens, with the ERC-20 and Uniswap v4 pool of each coin."
 icon: lucide/file-code
 ---
 
@@ -21,6 +23,7 @@ Robinhood Chain, chain ID 4663. Block explorer: [robin.etherscan.io](https://rob
 | Contract | Address |
 |----------|---------|
 | Controller | [`0x1d05Da4495E57C764229Ec355FCEC1298C6A4AeD`](https://robin.etherscan.io/address/0x1d05Da4495E57C764229Ec355FCEC1298C6A4AeD) |
+| Factory | [`0x202EF92EA2965B2A0d8Ed6ce1d0eB0a45abA6Bda`](https://robin.etherscan.io/address/0x202EF92EA2965B2A0d8Ed6ce1d0eB0a45abA6Bda) |
 | Hook | [`0x151b62aFEB631205900559239C8aa1Bf8451f0CC`](https://robin.etherscan.io/address/0x151b62aFEB631205900559239C8aa1Bf8451f0CC) |
 | Earn Vault | [`0x1fd8082AC782444EcD013803A18BAD383BFAc0F8`](https://robin.etherscan.io/address/0x1fd8082AC782444EcD013803A18BAD383BFAc0F8) |
 | Lens | [`0xfc6B4d970101E699336B3879A77c5144033a136D`](https://robin.etherscan.io/address/0xfc6B4d970101E699336B3879A77c5144033a136D) |

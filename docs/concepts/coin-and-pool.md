@@ -1,4 +1,6 @@
 ---
+title: "Coin and Uniswap v4 pool"
+description: "How a Gmoon coin and its Uniswap v4 USDG pool are created in one transaction, with the whole supply in the pool and no bonding curve or graduation."
 icon: lucide/droplets
 ---
 

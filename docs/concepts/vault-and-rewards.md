@@ -1,4 +1,6 @@
 ---
+title: "Earn Vault and rewards"
+description: "How a Gmoon Earn Vault converts 75% of trading fees into reward assets and pays them to the coin's creator and to holders who deposit the coin."
 icon: lucide/coins
 ---
 

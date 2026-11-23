@@ -1,4 +1,6 @@
 ---
+title: "How to launch a coin on Robinhood Chain"
+description: "Launch a coin on Gmoon in one transaction. Pick a name, a fee and reward assets, and trade from the first block. You pay only the network fee in ETH."
 icon: lucide/rocket
 ---
 

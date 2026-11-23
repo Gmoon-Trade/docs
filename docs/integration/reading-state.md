@@ -1,4 +1,6 @@
 ---
+title: "Reading state with the Lens contract"
+description: "Read coin pages, table rows and profiles from Gmoon with one to three eth_calls using the Lens contract instead of reading each contract."
 icon: lucide/eye
 ---
 

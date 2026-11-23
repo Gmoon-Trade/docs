@@ -1,4 +1,6 @@
 ---
+title: "Launch a coin with Controller.deployToken"
+description: "Integration guide for Controller.deployToken: how a coin, its Earn Vault and its Uniswap v4 USDG pool are created, with an optional first buy."
 icon: lucide/rocket
 ---
 

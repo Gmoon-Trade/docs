@@ -1,4 +1,6 @@
 ---
+title: "Reward assets: tokenized stocks, ETFs and crypto"
+description: "Which assets a Gmoon coin can pay as rewards: Robinhood Stock Tokens backed 1:1 by shares, ETFs and crypto assets chosen by the creator at launch."
 icon: lucide/chart-pie
 ---
 

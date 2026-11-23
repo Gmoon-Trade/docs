@@ -1,4 +1,6 @@
 ---
+title: "Buy and sell Gmoon coins through Uniswap v4"
+description: "How to trade a Gmoon coin through any Uniswap v4 router. The pool's Hook charges the trading fee inside the swap."
 icon: lucide/arrow-left-right
 ---
 

@@ -1,4 +1,6 @@
 ---
+title: "Earn rewards by depositing coins in an Earn Vault"
+description: "Deposit a Gmoon coin in its Earn Vault and earn a share of its trading fees, paid in tokenized stocks, ETFs and crypto picked by the creator."
 icon: lucide/landmark
 ---
 

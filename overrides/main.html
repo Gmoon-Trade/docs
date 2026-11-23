@@ -17,3 +17,40 @@
   {{ super() }}
   {% include "partials/gm-pager.html" %}
 {% endblock %}
+
+{# Site footer, same items as the app footer (front/src/components/layout/site-footer.tsx); Terms and Privacy are not shown here #}
+{% block footer %}
+  {{ super() }}
+  <footer class="gm-footer-links">
+    <div class="gm-footer-group">
+      <a class="gm-footer-item" href="https://x.com/gmoontrade" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.3319 10.928L18.5437 5H17.3087L12.7833 10.1472L9.16883 5H5L10.4657 12.7835L5 19H6.2351L11.0141 13.5643L14.8312 19H19L13.3316 10.928H13.3319ZM11.6403 12.8521L11.0865 12.077L6.68013 5.90978H8.57717L12.1331 10.887L12.6869 11.662L17.3093 18.1316H15.4122L11.6403 12.8524V12.8521Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+    <div class="gm-footer-group">
+      <a class="gm-footer-item" href="https://tally.so/r/e5Dq9x" target="_blank" rel="noopener noreferrer">For Builders</a>
+      <a class="gm-footer-item" href="mailto:support@gmoon.trade">Support</a>
+    </div>
+  </footer>
+{% endblock %}
+
+{# SEO: Open Graph and Twitter cards; page title and description come from front matter #}
+{% block extrahead %}
+  {% set gm_title = (page.meta.title if page and page.meta and page.meta.title else page.title) ~ " - " ~ config.site_name %}
+  {% set gm_desc = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+  {% set gm_image = config.site_url ~ "assets/og-image.png" %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ gm_title }}">
+  <meta property="og:description" content="{{ gm_desc }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ gm_image }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@gmoontrade">
+  <meta name="twitter:title" content="{{ gm_title }}">
+  <meta name="twitter:description" content="{{ gm_desc }}">
+  <meta name="twitter:image" content="{{ gm_image }}">
+  {{ super() }}
+{% endblock %}

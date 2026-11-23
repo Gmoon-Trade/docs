@@ -372,6 +372,19 @@ body { -webkit-font-smoothing: antialiased; background: var(--bg-1); }
 .md-footer__title { font-size: 15px; }
 .md-footer__direction { font-size: 12px; color: var(--tf-4); text-transform: uppercase; letter-spacing: .02em; }
 .md-footer-meta { background: var(--bg-1); }
+/* Same layout as the app footer: one row, items split by dividers, groups pushed to the edges. */
+.gm-footer-links { background: var(--bg-1); border-top: 1px solid var(--border-0); padding: 8px 32px; min-height: 41px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; line-height: 24px; color: var(--tf-3); }
+.gm-footer-group { display: flex; align-items: center; gap: 16px; }
+.gm-footer-group > * + * { padding-left: 16px; border-left: 1px solid var(--border-0); }
+.gm-footer-item { display: inline-flex; align-items: center; height: 24px; white-space: nowrap; }
+a.gm-footer-item { color: var(--tf-3); transition: color .15s; }
+a.gm-footer-item:hover { color: var(--tf-1); }
+/* phone: the two groups stack, each one spans the full width so items are spread, not packed to the left */
+@media (max-width: 700px) {
+  .gm-footer-links { padding: 8px 16px; flex-direction: column; align-items: stretch; }
+  .gm-footer-group { justify-content: space-between; gap: 12px; }
+  .gm-footer-group > * + * { padding-left: 12px; }
+}
 
 /* phone: 16px side gutter */
 @media (max-width: 76.234375em) {
